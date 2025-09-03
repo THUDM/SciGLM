@@ -155,3 +155,6 @@ weights
 save/
 checkpoints/
 runs/
+
+# Claude Code
+.claude/*
